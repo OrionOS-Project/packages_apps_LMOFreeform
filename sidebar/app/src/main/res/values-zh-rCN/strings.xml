@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">侧边栏</string>
@@ -49,4 +50,17 @@
     <string name="sidebar_swipe_to_open_summary">滑动滑块即可打开侧边栏抽屉</string>
     <string name="sidebar_hide_on_gamespace_title">当游戏空间启用时隐藏</string>
     <string name="sidebar_hide_on_gamespace_summary">使用游戏空间并在游戏运行时自动隐藏侧边栏滑块</string>
+=======
+<resources>
+    <string name="app_name">侧边栏</string>
+
+    <!--SettingsFragment-->
+    <string name="enable_sideline">使用侧边栏</string>
+    <string name="sidebar_label">侧边栏</string>
+    <string name="sidebar_summary">在浮动窗口中快速打开应用</string>
+    <string name="sidebar_app_setting_label">固定应用</string>
+    <string name="sidebar_settings_description">打开侧边栏设置</string>
+    <string name="sidebar_predicted_apps">显示应用推荐</string>
+    <string name="sidebar_predicted_apps_summary">在固定应用下方显示最多 6 个推荐应用</string>
+>>>>>>> 95ac2ee (LMOFreeform: Import Simplified Chinese translation)
 </resources>
