@@ -8,5 +8,6 @@
         <permission name="android.permission.PACKAGE_USAGE_STATS"/>
         <permission name="android.permission.GET_TASKS"/>
         <permission name="android.permission.MANAGE_GAME_MODE"/>
+        <permission name="com.orion.permission.START_FREEFORM"/>
     </privapp-permissions>
 </permissions>
